@@ -1,0 +1,68 @@
+{
+  "name": "browser-agent-kit",
+  "version": "0.1.0",
+  "description": "Complete TypeScript SDK for building AI-ready browser automation agents with Playwright, featuring intelligent element selection, state tracking, and AI-assisted interaction patterns",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.esm.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./playwright": {
+      "import": "./dist/playwright.esm.js",
+      "require": "./dist/playwright.js",
+      "types": "./dist/playwright.d.ts"
+    },
+    "./agents": {
+      "import": "./dist/agents.esm.js",
+      "require": "./dist/agents.js",
+      "types": "./dist/agents.d.ts"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "biome check",
+    "prepare": "husky install"
+  },
+  "keywords": [
+    "browser",
+    "automation",
+    "playwright",
+    "ai",
+    "agents",
+    "test",
+    "rpa",
+    "typescript"
+  ],
+  "author": "WorkBuddy Project",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/workbuddy/browser-agent-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/workbuddy/browser-agent-kit/issues"
+  },
+  "homepage": "https://github.com/workbuddy/browser-agent-kit#readme",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "playwright": "^1.40.0",
+    "vitest": "^5.1.1",
+    "typescript": "^5.0.0",
+    "biome": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
