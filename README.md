@@ -1,5 +1,7 @@
 # Browser Agent Kit
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-blue.svg)](https://www.typescriptlang.org/)
 [![Playwright](https://img.shields.io/badge/Playwright-1.40+-green.svg)](https://playwright.dev/)
@@ -21,7 +23,7 @@ Browser Agent Kit provides intelligent element selection, state tracking, reusab
 ## 🚀 Quick Start
 
 ```bash
-npm install browser-agent-kit playwright
+npm installNone github:zkzWilliamzhou/browser-agent-kit playwright
 ```
 
 ```typescript
@@ -65,7 +67,7 @@ main().catch(console.error);
 ## 📦 Installation
 
 ```bash
-npm install browser-agent-kit playwright
+npm installNone github:zkzWilliamzhou/browser-agent-kit playwright
 ```
 
 ## 🔧 Core Concepts
