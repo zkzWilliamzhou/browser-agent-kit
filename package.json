@@ -1,5 +1,5 @@
 {
-  "name": "browser-agent-kit",
+  "name": "@zkzwilliamzhou/browser-agent-kit",
   "version": "0.1.0",
   "description": "Complete TypeScript SDK for building AI-ready browser automation agents with Playwright, featuring intelligent element selection, state tracking, and AI-assisted interaction patterns",
   "main": "dist/index.js",
