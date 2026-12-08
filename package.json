@@ -28,8 +28,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "lint": "biome check",
-    "prepare": "husky install"
+    "lint": "biome check"
   },
   "keywords": [
     "browser",

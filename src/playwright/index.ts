@@ -364,7 +364,7 @@ export class PlaywrightAdapter {
       fallbacks.push(primary.replace('[id="', '[id="fallback-').replace('"]', '"]'));
     }
     if (primary.includes('[class="')) {
-      fallbacks.push(primary.replace('[class="', '[class*="')).replace('"]', '"]'));
+      fallbacks.push(primary.replace('[class="', '[class*="').replace('"]', '"]'));
     }
     if (primary.includes('text=')) {
       fallbacks.push(primary.replace('text=', 'has-text='));
